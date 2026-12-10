@@ -40,16 +40,16 @@ Unlike regular green tea — where leaves are steeped and discarded — with mat
 ### Traditional Method (Usucha — Thin Tea)
 
 1. **Sift** 1–2 teaspoons of matcha powder into a bowl to remove clumps.
-2. **Add** about 2 oz (60 ml) of hot water — ideally around 175°F (80°C). Avoid boiling water, as it can make the matcha taste bitter.
-3. **Whisk** vigorously with a bamboo whisk (chasen) in a "W" or "M" motion until the tea is frothy and smooth.
+2. **Add** about 2.7 oz (80 ml) of hot water — ideally around 158°F (70°C). Avoid boiling water, as it can make the matcha taste bitter.
+3. **Whisk** vigorously with a bamboo whisk (chasen) in a "W" or "M" motion for about 30 seconds, until the tea is frothy and smooth.
 4. **Enjoy** immediately.
 
 ### Matcha Latte
 
-1. Sift 1–2 teaspoons of matcha into a cup.
-2. Add a small splash of hot water and whisk until smooth.
-3. Heat and froth your milk of choice (dairy, oat, almond, etc.).
-4. Pour the frothed milk over the matcha concentrate.
+1. Sift 3 g (about 1½ teaspoons) of matcha into a cup.
+2. Add 1 oz (30 ml) of hot water at around 158°F (70°C) and whisk for about 15 seconds, until smooth.
+3. Steam and froth about 5 oz (150 ml) of your milk of choice (dairy, oat, almond, etc.).
+4. Pour the steamed milk over the matcha concentrate.
 5. Sweeten to taste if desired.
 
 ## Storage Tips
